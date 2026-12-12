@@ -10,7 +10,7 @@ O projeto também faz parte do meu portfólio de desenvolvimento e tem como obje
 
 ## 🌐 Acesse o projeto
 
-[Visualizar site](link)
+[Visualizar site](https://juliaturatti.github.io/site-literario/)
 
 ## 💻 Tecnologias utilizadas
 
