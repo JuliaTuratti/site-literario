@@ -117,7 +117,7 @@ nav ul {
         /* radial-gradient(circle at center, rgba(43, 9, 20, 0.35), transparent 60%),
         var(--preto); */
         linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55));
-        background-image: url("imagem/hobbies/fundohobbies.png");
+        background-image: url("../imagem/hobbies/fundohobbies.png");
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
